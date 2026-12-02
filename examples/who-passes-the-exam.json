@@ -1,0 +1,59 @@
+{
+  "meta": {"title": "Who Passes the Exam?", "duration": 30.5, "fps": 30},
+  "audio": {"sfx": true},
+  "cast": [
+    {"id": "procrastination", "name": "PROCRASTINATION", "color": "#9A9A9A", "value": 0, "unit": "HRS", "set": "desk", "do": "study"},
+    {"id": "motivation", "name": "MOTIVATION", "color": "#5EC8FF", "value": 0, "unit": "HRS", "set": "desk", "do": "study"},
+    {"id": "discipline", "name": "DISCIPLINE", "color": "#F4F4F4", "value": 0, "unit": "HRS", "set": "desk", "do": "study"},
+    {"id": "obsession", "name": "OBSESSION", "color": "#FFD23F", "value": 0, "unit": "HRS", "set": "desk", "do": "study"}
+  ],
+  "timeline": [
+    {"t": 0.0, "title": "WHO PASSES THE EXAM?", "sub": "DAY 1"},
+
+    {"t": 2.8, "title": "MOTIVATION GOES ALL IN.", "tint": "motivation"},
+    {"t": 2.8, "cam": {"focus": ["motivation"], "zoom": 1.7, "dur": 0.9}},
+    {"t": 3.0, "who": "motivation", "do": "study", "speed": 2.2, "set": 8, "say": "New sem, new me!", "say_dur": 1.9},
+    {"t": 3.4, "who": "discipline", "set": 2},
+    {"t": 3.6, "who": "obsession", "set": 6},
+
+    {"t": 5.6, "title": "PROCRASTINATION SCROLLS.", "tint": "procrastination"},
+    {"t": 5.6, "cam": {"focus": ["procrastination"], "zoom": 1.7, "dur": 0.8}},
+    {"t": 5.8, "who": "procrastination", "do": "scroll", "say": "5 more minutes.", "say_dur": 1.9},
+
+    {"t": 8.4, "title": "MOTIVATION FADES.", "sub": "DAY 7", "tint": "motivation"},
+    {"t": 8.4, "cam": {"focus": ["motivation"], "zoom": 1.7, "dur": 0.8}},
+    {"t": 8.6, "who": "motivation", "do": "lounge", "set": 9, "say": "Tomorrow.", "dim": 0.4},
+    {"t": 9.6, "who": "motivation", "tag": "STOPPED"},
+    {"t": 10.6, "who": "motivation", "alpha": 0.0, "fade_dur": 0.9},
+
+    {"t": 11.2, "title": "DISCIPLINE: 2 HOURS A DAY.", "sub": "DAY 14"},
+    {"t": 11.2, "cam": {"x": 0, "zoom": 1.0, "dur": 0.9}},
+    {"t": 11.5, "who": "discipline", "set": 28},
+    {"t": 11.8, "who": "obsession", "set": 84},
+
+    {"t": 14.0, "title": "OBSESSION STUDIES AT 3 AM.", "sub": "DAY 21", "tint": "obsession"},
+    {"t": 14.0, "cam": {"focus": ["obsession"], "zoom": 1.7, "dur": 0.9}},
+    {"t": 14.2, "who": "obsession", "do": "study", "speed": 1.6, "set": 126, "aura": 0.2},
+
+    {"t": 16.8, "title": "THE NIGHT BEFORE THE EXAM.", "sub": "DAY 29"},
+    {"t": 16.8, "cam": {"focus": ["procrastination"], "zoom": 1.7, "dur": 0.9}},
+    {"t": 17.0, "who": "procrastination", "do": "study", "speed": 3.2, "effort": 1.0, "set": 12, "say": "I got this..."},
+    {"t": 19.4, "who": "procrastination", "do": "doze", "say": "Zzz...", "say_dur": 1.5},
+    {"t": 19.9, "who": "procrastination", "tag": "ASLEEP"},
+
+    {"t": 21.4, "title": "EXAM DAY.", "sub": "DAY 30"},
+    {"t": 21.4, "cam": {"x": 0, "zoom": 1.0, "dur": 0.9}},
+    {"t": 21.9, "who": "procrastination", "tag": "FAILED", "dim": 0.5},
+    {"t": 22.5, "who": "discipline", "set": 60, "do": "cheer"},
+    {"t": 22.9, "who": "discipline", "tag": "PASSED"},
+
+    {"t": 24.4, "title": "OBSESSION TOPS THE CLASS.", "tint": "obsession"},
+    {"t": 24.4, "cam": {"focus": ["discipline", "obsession"], "dur": 0.9}},
+    {"t": 24.6, "who": "obsession", "set": 180, "do": "cheer", "aura": 0.32},
+    {"t": 24.8, "flash": 0.15, "flash_color": "#FFD23F"},
+    {"t": 25.1, "who": "obsession", "tag": "TOP 1"},
+
+    {"t": 27.8, "cam": {"x": 0, "zoom": 1.0, "dur": 1.0}},
+    {"t": 28.0, "end": "WHICH ONE ARE YOU?", "tint": "#FFD23F"}
+  ]
+}

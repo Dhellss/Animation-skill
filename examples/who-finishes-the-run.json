@@ -1,0 +1,47 @@
+{
+  "meta": {"title": "Who Finishes the Run?", "duration": 30.0, "fps": 30},
+  "audio": {"bpm": 140, "first_beat": 0.0, "sfx": true},
+  "cast": [
+    {"id": "hype", "name": "HYPE", "color": "#FF9F43", "value": 0, "unit": "KM", "do": "run", "params": {"in_place": true}},
+    {"id": "excuses", "name": "EXCUSES", "color": "#9A9A9A", "value": 0, "unit": "KM", "do": "run", "params": {"in_place": true, "pace": 0.8}},
+    {"id": "discipline", "name": "DISCIPLINE", "color": "#F4F4F4", "value": 0, "unit": "KM", "do": "run", "params": {"in_place": true}},
+    {"id": "obsession", "name": "OBSESSION", "color": "#FFD23F", "value": 0, "unit": "KM", "do": "run", "params": {"in_place": true, "pace": 1.05}}
+  ],
+  "timeline": [
+    {"t": 0.0, "title": "WHO FINISHES THE RUN?", "sub": "MINUTE 1"},
+    {"t": "bar2", "who": "all", "set": 1},
+
+    {"t": "bar3", "title": "HYPE SPRINTS OFF THE LINE.", "sub": "MINUTE 5", "tint": "hype"},
+    {"t": "bar3", "cam": {"focus": ["hype", "excuses"], "dur": 0.9}},
+    {"t": "bar3", "who": "hype", "do": "run", "in_place": true, "pace": 1.7, "set": 3, "say": "Too easy!"},
+    {"t": "bar3+1", "who": ["discipline", "obsession"], "set": 1.2},
+
+    {"t": "bar5", "title": "EXCUSES FINDS A REASON.", "sub": "MINUTE 9", "tint": "excuses"},
+    {"t": "bar5", "who": "excuses", "do": "slump", "say": "My shoes hurt.", "say_dur": 1.9},
+    {"t": "bar6", "who": "excuses", "do": "sit", "tag": "STOPPED"},
+
+    {"t": "bar7", "title": "HYPE HITS THE WALL.", "sub": "MINUTE 14", "tint": "hype"},
+    {"t": "bar7", "cam": {"focus": ["hype"], "zoom": 1.8, "dur": 0.8}},
+    {"t": "bar7", "who": "hype", "do": "slump", "say": "I'm cooked.", "dim": 0.5},
+    {"t": "bar8", "who": "hype", "do": "sit", "tag": "OUT OF BREATH"},
+
+    {"t": "bar9", "title": "DISCIPLINE KEEPS ONE PACE.", "sub": "MINUTE 120"},
+    {"t": "bar9", "cam": {"x": 0, "zoom": 1.0, "dur": 0.9}},
+    {"t": "bar9", "who": "discipline", "set": 21},
+    {"t": "bar9+1", "who": "obsession", "set": 24},
+
+    {"t": "bar11", "title": "KILOMETER 42.", "sub": "MINUTE 230"},
+    {"t": "bar11", "cam": {"focus": ["discipline", "obsession"], "dur": 0.9}},
+    {"t": "bar11", "who": "discipline", "set": 42.2, "do": "celebrate", "aura": 0.18},
+    {"t": "bar11", "flash": 0.12},
+    {"t": "bar11+2", "who": "discipline", "tag": "FINISHED"},
+
+    {"t": "bar13", "title": "OBSESSION KEEPS GOING.", "tint": "obsession"},
+    {"t": "bar13", "who": "obsession", "set": 50, "do": "run", "in_place": true, "pace": 1.3, "aura": 0.3},
+    {"t": "bar14", "who": "obsession", "set": 60},
+    {"t": "bar14", "pulse": "beats", "pulse_until": "bar16"},
+
+    {"t": "bar15+2", "cam": {"x": 0, "zoom": 1.0, "dur": 1.0}},
+    {"t": "bar16", "end": "WHICH ONE ARE YOU?", "tint": "#FFD23F"}
+  ]
+}

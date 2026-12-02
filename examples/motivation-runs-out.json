@@ -1,0 +1,67 @@
+{
+  "meta": {"title": "Motivation Runs Out", "duration": 34.5, "fps": 30, "vignette": 0.5, "fade_out": 0.8},
+  "audio": {"sfx": true},
+  "cast": [
+    {"id": "motivation", "name": "MOTIVATION", "color": "#5EC8FF", "value": 100, "battery": true,
+     "set": "pullup", "station": false, "do": "ready", "params": {"hype": 1.0}, "alpha": 0, "aura": 0.1, "x": 0},
+    {"id": "discipline", "name": "DISCIPLINE", "color": "#F4F4F4", "value": 0, "unit": "REPS",
+     "set": "pullup", "set_glow": 1.0, "do": "ready", "alpha": 0, "aura": 0.06, "x": 0}
+  ],
+  "timeline": [
+    {"t": 0.0, "title": "MOTIVATION.", "sub": "DAY 1"},
+    {"t": 0.0, "cam": {"x": 0, "y": 330, "zoom": 2.0, "dur": 0}},
+    {"t": 0.3, "who": "motivation", "alpha": 1, "alpha_dur": 0.8, "sfx": "powerup"},
+    {"t": 0.7, "who": "motivation", "say": "LET'S GO!", "say_dur": 1.4},
+    {"t": 1.5, "cam": {"x": 0, "y": 80, "zoom": 1.75, "dur": 1.3}},
+    {"t": 2.0, "who": "motivation", "do": "mount"},
+
+    {"t": 2.9, "who": "motivation", "do": "pullup", "reps": 4, "up": 0.42, "hold": 0.04, "down": 0.46, "rest": 0.12,
+     "kip": 0.7, "count": -8, "tick_sfx": false, "look": 0.0},
+    {"t": 2.9, "heart": 118, "heart_gain": 0.35},
+    {"t": 3.0, "title": "HE GOES ALL IN."},
+
+    {"t": 7.3, "who": "motivation", "do": "pullup", "reps": 2, "up": 1.0, "hold": 0.05, "down": 0.9, "rest": 0.6,
+     "stick": 2.0, "tremble": 1.0, "count": -22, "tick_sfx": false, "look": 0.6},
+    {"t": 8.0, "title": "THE FEELING FADES.", "sub": "DAY 4", "heart": 92, "heart_gain": 0.35},
+    {"t": 8.0, "cam": {"x": 0, "y": 160, "zoom": 1.95, "dur": 1.2}},
+    {"t": 11.9, "who": "motivation", "set": 9, "say": "Maybe tomorrow...", "say_dur": 1.8},
+    {"t": 12.0, "sfx": "lowbatt"},
+
+    {"t": 12.4, "title": "NO MOTIVATION. NO REPS.", "sub": "DAY 6", "heart": 64, "heart_gain": 0.3},
+    {"t": 12.4, "cam": {"x": 0, "y": 220, "zoom": 2.2, "dur": 0.8}},
+    {"t": 12.5, "who": "motivation", "do": "pullup", "reps": 1, "fail": true, "fail_h": 0.25, "up": 0.9, "stall": 0.5,
+     "down": 0.7, "stick": 1.0, "tremble": 1.5, "kick": 0.3, "count": 0, "look": 0.9},
+    {"t": 12.9, "sfx": "lowbatt"},
+    {"t": 13.4, "who": "motivation", "set": 0, "sfx": "powerdown", "dim": 0.35, "dim_dur": 1.0, "aura": 0.0},
+    {"t": 14.6, "who": "motivation", "do": "drop", "look": 0.95},
+    {"t": 14.6, "cam": {"x": 0, "y": 80, "zoom": 1.75, "dur": 1.0}},
+    {"t": 15.0, "heart": 0},
+    {"t": 15.3, "who": "motivation", "alpha": 0, "alpha_dur": 1.4},
+
+    {"t": 16.4, "title": "THE BAR IS STILL THERE.", "sub": "DAY 7"},
+    {"t": 16.4, "cam": {"x": 0, "y": 200, "zoom": 2.0, "dur": 2.0, "ease": "smooth"}},
+
+    {"t": 18.4, "title": "DISCIPLINE SHOWS UP.", "heart": 72, "heart_gain": 0.3},
+    {"t": 18.4, "cam": {"x": 0, "y": 80, "zoom": 1.75, "dur": 1.0}},
+    {"t": 18.4, "who": "discipline", "alpha": 1, "alpha_dur": 1.0},
+    {"t": 19.3, "who": "discipline", "do": "mount"},
+    {"t": 20.2, "who": "discipline", "do": "pullup", "reps": 30, "up": 0.85, "hold": 0.1, "down": 0.85, "rest": 0.35,
+     "tick_sfx": "clock", "tick_gain": 0.55, "look": 0.1},
+
+    {"t": 22.0, "title": "SAME REPS. EVERY DAY.", "sub": "DAY 30"},
+    {"t": 22.0, "who": "discipline", "set": 900},
+    {"t": 22.0, "cam": {"x": 0, "y": 150, "zoom": 2.0, "dur": 3.0, "ease": "smooth"}},
+
+    {"t": 25.0, "title": "FEELING IT OR NOT.", "sub": "DAY 100"},
+    {"t": 25.0, "who": "discipline", "set": 3000},
+    {"t": 25.0, "cam": {"x": 0, "y": 80, "zoom": 1.75, "dur": 1.0}},
+
+    {"t": 28.0, "title": "MOTIVATION STARTS IT.", "sub": "DAY 365"},
+    {"t": 28.0, "who": "discipline", "set": 10950, "aura": 0.16, "aura_dur": 2.0},
+    {"t": 28.0, "cam": {"x": 0, "y": 180, "zoom": 2.1, "dur": 3.4, "ease": "smooth"}},
+    {"t": 30.0, "title": "DISCIPLINE FINISHES IT."},
+
+    {"t": 31.6, "end": "WHAT DO YOU RUN ON?", "tint": "#5EC8FF"},
+    {"t": 31.6, "cam": {"x": 0, "y": 60, "zoom": 1.5, "dur": 2.0}}
+  ]
+}

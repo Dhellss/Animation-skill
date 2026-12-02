@@ -1,0 +1,75 @@
+{
+  "meta": {"title": "Who Saves ₱100,000?", "duration": 31.0, "fps": 30},
+  "audio": {"sfx": true},
+  "cast": [
+    {"id": "ego", "name": "EGO", "color": "#FF5A5F", "value": 0, "prefix": "₱", "set": "jar", "goal": 100000, "do": "idle"},
+    {"id": "excuses", "name": "EXCUSES", "color": "#9A9A9A", "value": 0, "prefix": "₱", "set": "jar", "goal": 100000, "do": "idle"},
+    {"id": "patience", "name": "PATIENCE", "color": "#7CFF6B", "value": 0, "prefix": "₱", "set": "jar", "goal": 100000, "do": "idle"},
+    {"id": "obsession", "name": "OBSESSION", "color": "#FFD23F", "value": 0, "prefix": "₱", "set": "jar", "goal": 100000, "do": "idle"}
+  ],
+  "timeline": [
+    {"t": 0.0, "title": "WHO SAVES ₱100,000?", "sub": "DAY 1"},
+    {"t": 0.6, "who": ["ego", "patience", "obsession"], "do": "save"},
+    {"t": 1.3, "who": "ego", "set": 500},
+    {"t": 1.5, "who": "patience", "set": 275},
+    {"t": 1.7, "who": "obsession", "set": 300},
+
+    {"t": 2.8, "title": "EGO SAVES TO SHOW OFF.", "sub": "DAY 30", "tint": "ego"},
+    {"t": 2.8, "cam": {"focus": ["ego"], "zoom": 1.7, "dur": 0.9}},
+    {"t": 3.0, "who": "ego", "do": "save", "every": 0.75, "say": "Easy money."},
+    {"t": 3.4, "who": "ego", "set": 10000},
+    {"t": 3.4, "who": "patience", "set": 8250},
+    {"t": 3.6, "who": "obsession", "set": 15000},
+
+    {"t": 5.6, "title": "EXCUSES STARTS NEXT MONTH.", "tint": "excuses"},
+    {"t": 5.6, "cam": {"focus": ["excuses"], "zoom": 1.7, "dur": 0.8}},
+    {"t": 5.8, "who": "excuses", "do": "phone", "say": "Next month.", "say_dur": 1.8},
+
+    {"t": 8.4, "title": "PATIENCE: ₱275 A DAY.", "sub": "DAY 60", "tint": "patience"},
+    {"t": 8.4, "cam": {"focus": ["patience"], "zoom": 1.7, "dur": 0.8}},
+    {"t": 8.8, "who": "patience", "set": 16500},
+    {"t": 8.8, "who": "ego", "set": 20000},
+    {"t": 9.0, "who": "obsession", "set": 30000},
+
+    {"t": 11.2, "title": "EGO WANTS A NEW PHONE.", "sub": "DAY 90", "tint": "ego"},
+    {"t": 11.2, "cam": {"focus": ["ego"], "zoom": 1.7, "dur": 0.8}},
+    {"t": 11.4, "who": "ego", "do": "phone", "show": true, "say": "New phone!"},
+    {"t": 12.1, "who": "ego", "set": 0},
+    {"t": 13.1, "who": "ego", "tag": "BROKE", "dim": 0.45},
+    {"t": 13.4, "who": "ego", "do": "phone"},
+    {"t": 11.6, "who": "patience", "set": 24750},
+    {"t": 11.6, "who": "obsession", "set": 45000},
+
+    {"t": 14.0, "title": "NEXT MONTH. AGAIN.", "sub": "DAY 180", "tint": "excuses"},
+    {"t": 14.0, "cam": {"focus": ["excuses"], "zoom": 1.7, "dur": 0.8}},
+    {"t": 14.2, "who": "excuses", "do": "slump", "say": "Next month."},
+    {"t": 15.2, "who": "excuses", "tag": "STILL ₱0"},
+    {"t": 14.4, "who": "patience", "set": 49500},
+    {"t": 14.4, "who": "obsession", "set": 70000},
+
+    {"t": 16.8, "title": "OBSESSION: TWO INCOMES.", "sub": "DAY 200", "tint": "obsession"},
+    {"t": 16.8, "cam": {"focus": ["obsession"], "zoom": 1.7, "dur": 0.9}},
+    {"t": 17.0, "who": "obsession", "do": "save", "every": 0.55, "say": "Side hustle.", "aura": 0.15},
+    {"t": 17.4, "who": "obsession", "set": 90000},
+    {"t": 17.4, "who": "patience", "set": 55000},
+
+    {"t": 19.6, "title": "SMALL DEPOSITS ADD UP.", "sub": "DAY 300"},
+    {"t": 19.6, "cam": {"x": 0, "zoom": 1.0, "dur": 0.9}},
+    {"t": 20.0, "who": "patience", "set": 82500},
+    {"t": 20.3, "who": "obsession", "set": 200000},
+
+    {"t": 22.4, "title": "PATIENCE HITS ₱100,375.", "sub": "DAY 365", "tint": "patience"},
+    {"t": 22.4, "cam": {"focus": ["patience", "obsession"], "dur": 0.9}},
+    {"t": 22.8, "who": "patience", "set": 100375},
+    {"t": 23.1, "who": "patience", "do": "celebrate", "aura": 0.2},
+    {"t": 23.6, "who": "patience", "tag": "GOAL REACHED"},
+
+    {"t": 25.2, "title": "OBSESSION HITS ₱300,000.", "tint": "obsession"},
+    {"t": 25.4, "who": "obsession", "set": 300000, "do": "flex", "aura": 0.32},
+    {"t": 25.6, "flash": 0.15, "flash_color": "#FFD23F"},
+    {"t": 26.0, "who": "obsession", "tag": "3X THE GOAL"},
+
+    {"t": 28.2, "cam": {"x": 0, "zoom": 1.0, "dur": 1.0}},
+    {"t": 28.4, "end": "WHERE'S YOUR MONEY GOING?", "tint": "#FFD23F"}
+  ]
+}

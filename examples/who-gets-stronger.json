@@ -1,0 +1,62 @@
+{
+  "meta": {"title": "Who Gets Stronger?", "duration": 30.0, "fps": 30},
+  "audio": {"sfx": true},
+  "cast": [
+    {"id": "talent", "name": "TALENT", "color": "#3EE6C1", "value": 40, "unit": "KG", "do": "lift"},
+    {"id": "hype", "name": "HYPE", "color": "#FF9F43", "value": 40, "unit": "KG", "do": "lift"},
+    {"id": "discipline", "name": "DISCIPLINE", "color": "#F4F4F4", "value": 40, "unit": "KG", "do": "lift"},
+    {"id": "obsession", "name": "OBSESSION", "color": "#FFD23F", "value": 40, "unit": "KG", "do": "lift"}
+  ],
+  "timeline": [
+    {"t": 0.0, "title": "WHO GETS STRONGER?", "sub": "DAY 1"},
+
+    {"t": 2.6, "title": "TALENT STARTS AT 100 KG.", "tint": "talent"},
+    {"t": 2.6, "cam": {"focus": ["talent", "hype"], "dur": 0.9}},
+    {"t": 2.8, "who": "talent", "set": 100, "say": "Easy."},
+    {"t": 3.0, "who": "talent", "do": "lift", "speed": 1.15},
+
+    {"t": 5.4, "title": "HYPE TRAINS TWICE A DAY.", "sub": "DAY 7", "tint": "hype"},
+    {"t": 5.4, "who": "hype", "set": 90, "do": "lift", "speed": 1.7, "effort": 0.35},
+    {"t": 5.6, "who": "discipline", "set": 45},
+    {"t": 5.6, "who": "obsession", "set": 50},
+
+    {"t": 8.0, "title": "HYPE BURNS OUT.", "sub": "DAY 21", "tint": "hype"},
+    {"t": 8.0, "cam": {"focus": ["hype"], "zoom": 1.8, "dur": 0.8}},
+    {"t": 8.2, "who": "hype", "do": "quit", "say": "I need a break.", "say_dur": 1.8},
+    {"t": 9.4, "who": "hype", "tag": "BURNED OUT"},
+
+    {"t": 10.6, "title": "TALENT STOPS SHOWING UP.", "sub": "DAY 60", "tint": "talent"},
+    {"t": 10.6, "cam": {"focus": ["talent", "hype"], "dur": 0.8}},
+    {"t": 10.8, "who": "talent", "do": "lie", "say": "I'm a natural.", "say_dur": 1.8},
+    {"t": 11.8, "who": "talent", "tag": "RESTING", "dim": 0.4},
+    {"t": 11.5, "who": "hype", "alpha": 0.0, "fade_dur": 0.8},
+
+    {"t": 13.2, "title": "DISCIPLINE: +5 KG A MONTH.", "sub": "DAY 120"},
+    {"t": 13.2, "cam": {"x": 0, "zoom": 1.0, "dur": 0.9}},
+    {"t": 13.4, "who": "discipline", "set": 60},
+    {"t": 13.6, "who": "obsession", "set": 95, "do": "lift", "speed": 1.2, "effort": 0.2},
+
+    {"t": 15.8, "title": "TALENT TRIES 120 KG.", "sub": "DAY 200", "tint": "talent"},
+    {"t": 15.8, "cam": {"focus": ["talent"], "zoom": 1.8, "dur": 0.8}},
+    {"t": 16.0, "who": "talent", "set": 120, "do": "fail", "attempt": 1.2, "dim": 0.5},
+    {"t": 16.0, "who": "talent", "dim": 0.0, "dim_dur": 0.2},
+    {"t": 17.6, "who": "talent", "tag": "OUT OF SHAPE"},
+    {"t": 17.3, "shake": 10},
+
+    {"t": 19.0, "title": "SMALL WINS STACK UP.", "sub": "DAY 300"},
+    {"t": 19.0, "cam": {"x": 0, "zoom": 1.0, "dur": 0.9}},
+    {"t": 19.2, "who": "discipline", "set": 110},
+    {"t": 19.4, "who": "obsession", "set": 160},
+
+    {"t": 21.6, "title": "DISCIPLINE PULLS 120.", "sub": "DAY 365"},
+    {"t": 21.6, "cam": {"focus": ["discipline", "obsession"], "dur": 0.9}},
+    {"t": 21.8, "who": "discipline", "set": 120, "do": "max", "dur": 1.4, "aura": 0.18},
+
+    {"t": 24.2, "title": "OBSESSION KEEPS ADDING.", "tint": "obsession"},
+    {"t": 24.4, "who": "obsession", "set": 200, "do": "max", "dur": 2.0, "aura": 0.32},
+    {"t": 26.75, "flash": 0.16, "flash_color": "#FFD23F"},
+
+    {"t": 27.6, "cam": {"x": 0, "zoom": 1.0, "dur": 1.0}},
+    {"t": 27.8, "end": "WHICH ONE ARE YOU?", "tint": "#FFD23F"}
+  ]
+}

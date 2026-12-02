@@ -1,0 +1,65 @@
+{
+  "meta": {"title": "Who Gets 1,000 Subscribers?", "duration": 31.0, "fps": 30},
+  "audio": {"sfx": true},
+  "cast": [
+    {"id": "hype", "name": "HYPE", "color": "#FF9F43", "value": 0, "unit": "SUBS", "set": "desk", "prop": "laptop", "do": "study"},
+    {"id": "ego", "name": "EGO", "color": "#FF5A5F", "value": 0, "unit": "SUBS", "set": "desk", "prop": "laptop", "do": "study"},
+    {"id": "consistency", "name": "CONSISTENCY", "color": "#9B7BFF", "value": 0, "unit": "SUBS", "set": "desk", "prop": "laptop", "do": "study"},
+    {"id": "obsession", "name": "OBSESSION", "color": "#FFD23F", "value": 0, "unit": "SUBS", "set": "desk", "prop": "laptop", "do": "study"}
+  ],
+  "timeline": [
+    {"t": 0.0, "title": "WHO GETS 1,000 SUBSCRIBERS?", "sub": "WEEK 1"},
+    {"t": 1.4, "who": "hype", "set": 3},
+    {"t": 1.6, "who": "ego", "set": 5},
+    {"t": 1.8, "who": "consistency", "set": 2},
+    {"t": 2.0, "who": "obsession", "set": 1},
+
+    {"t": 2.8, "title": "HYPE UPLOADS 10 VIDEOS.", "tint": "hype"},
+    {"t": 2.8, "cam": {"focus": ["hype"], "zoom": 1.7, "dur": 0.9}},
+    {"t": 3.0, "who": "hype", "do": "study", "speed": 2.6, "say": "I'm going viral!", "say_dur": 1.9},
+
+    {"t": 5.6, "title": "12 VIEWS. HYPE QUITS.", "sub": "WEEK 2", "tint": "hype"},
+    {"t": 5.8, "who": "hype", "set": 4, "do": "lounge", "say": "Only 12 views?"},
+    {"t": 6.9, "who": "hype", "tag": "QUIT", "dim": 0.4},
+    {"t": 7.8, "who": "hype", "alpha": 0.0, "fade_dur": 0.9},
+
+    {"t": 8.4, "title": "EGO BLAMES THE ALGORITHM.", "sub": "WEEK 6", "tint": "ego"},
+    {"t": 8.4, "cam": {"focus": ["ego"], "zoom": 1.7, "dur": 0.8}},
+    {"t": 8.6, "who": "ego", "do": "scroll", "set": 9, "say": "The algorithm hates me.", "say_dur": 2.0},
+    {"t": 8.8, "who": "consistency", "set": 25},
+    {"t": 8.8, "who": "obsession", "set": 40},
+
+    {"t": 11.2, "title": "EGO BUYS 5,000 SUBS.", "sub": "WEEK 8", "tint": "ego"},
+    {"t": 11.6, "who": "ego", "set": 5000, "say": "Easy.", "sfx": "kaching"},
+
+    {"t": 13.6, "title": "YOUTUBE REMOVES THEM.", "tint": "ego"},
+    {"t": 14.0, "who": "ego", "set": 9, "do": "lounge", "dim": 0.45, "sfx": "drain"},
+    {"t": 14.8, "who": "ego", "tag": "FAKE SUBS GONE"},
+
+    {"t": 16.2, "title": "CONSISTENCY: 1 VIDEO A WEEK.", "sub": "WEEK 20", "tint": "consistency"},
+    {"t": 16.2, "cam": {"focus": ["consistency"], "zoom": 1.7, "dur": 0.9}},
+    {"t": 16.5, "who": "consistency", "set": 180},
+    {"t": 16.8, "who": "obsession", "set": 600},
+
+    {"t": 19.0, "title": "OBSESSION STUDIES THE DATA.", "sub": "WEEK 30", "tint": "obsession"},
+    {"t": 19.0, "cam": {"focus": ["obsession"], "zoom": 1.7, "dur": 0.9}},
+    {"t": 19.2, "who": "obsession", "do": "study", "speed": 1.7, "aura": 0.18, "say": "One more edit."},
+    {"t": 19.6, "who": "obsession", "set": 2400},
+    {"t": 19.6, "who": "consistency", "set": 400},
+
+    {"t": 21.8, "title": "ONE YEAR LATER.", "sub": "WEEK 52"},
+    {"t": 21.8, "cam": {"x": 0, "zoom": 1.0, "dur": 0.9}},
+    {"t": 22.4, "who": "consistency", "set": 1000, "sfx": "bell"},
+    {"t": 22.7, "who": "consistency", "do": "cheer", "aura": 0.18},
+    {"t": 23.2, "who": "consistency", "tag": "1K CLUB"},
+
+    {"t": 24.8, "title": "OBSESSION HITS 10K.", "tint": "obsession"},
+    {"t": 24.8, "cam": {"focus": ["consistency", "obsession"], "dur": 0.9}},
+    {"t": 25.0, "who": "obsession", "set": 10000, "do": "cheer", "aura": 0.32, "sfx": "bell"},
+    {"t": 25.3, "flash": 0.15, "flash_color": "#FFD23F"},
+    {"t": 25.7, "who": "obsession", "tag": "10X THE GOAL"},
+
+    {"t": 28.2, "cam": {"x": 0, "zoom": 1.0, "dur": 1.0}},
+    {"t": 28.4, "end": "WHICH CREATOR ARE YOU?", "tint": "#FFD23F"}
+  ]
+}

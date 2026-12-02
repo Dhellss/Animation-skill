@@ -1,0 +1,80 @@
+{
+  "meta": {"title": "Who Wins the Fight?", "duration": 31.0, "fps": 30},
+  "audio": {"sfx": true},
+  "cast": [
+    {"id": "talent", "name": "TALENT", "color": "#3EE6C1", "value": 0, "unit": "ROUNDS", "set": "bag", "do": "guard"},
+    {"id": "ego", "name": "EGO", "color": "#FF5A5F", "value": 0, "unit": "ROUNDS", "set": "bag", "do": "guard"},
+    {"id": "discipline", "name": "DISCIPLINE", "color": "#F4F4F4", "value": 0, "unit": "ROUNDS", "set": "bag", "do": "guard"},
+    {"id": "obsession", "name": "OBSESSION", "color": "#FFD23F", "value": 0, "unit": "ROUNDS", "set": "bag", "do": "guard"}
+  ],
+  "timeline": [
+    {"t": 0.0, "title": "WHO WINS THE FIGHT?", "sub": "WEEK 1"},
+    {"t": 0.7, "who": "discipline", "do": "punch", "speed": 1.0},
+    {"t": 0.9, "who": "obsession", "do": "punch", "speed": 1.25},
+    {"t": 1.6, "who": "discipline", "set": 3},
+    {"t": 1.9, "who": "obsession", "set": 6},
+
+    {"t": 2.8, "title": "TALENT SKIPS TRAINING.", "tint": "talent"},
+    {"t": 2.8, "cam": {"focus": ["talent"], "zoom": 1.7, "dur": 0.9}},
+    {"t": 3.0, "who": "talent", "do": "sit", "sad": false, "say": "I'm a natural.", "say_dur": 1.8},
+    {"t": 4.6, "who": "talent", "tag": "RESTING"},
+
+    {"t": 5.6, "title": "EGO TRAINS FOR THE CAMERA.", "tint": "ego"},
+    {"t": 5.6, "cam": {"focus": ["ego"], "zoom": 1.7, "dur": 0.8}},
+    {"t": 5.8, "who": "ego", "do": "punch", "speed": 1.7, "say": "Look at me!", "say_dur": 1.6},
+    {"t": 6.4, "flash": 0.1, "flash_sfx": "shutter"},
+    {"t": 7.0, "who": "ego", "set": 4},
+
+    {"t": 8.2, "title": "WHEN NOBODY'S WATCHING...", "tint": "ego"},
+    {"t": 8.4, "who": "ego", "do": "phone", "say": "Later.", "dim": 0.3},
+    {"t": 9.6, "who": "ego", "tag": "ON HIS PHONE"},
+
+    {"t": 10.8, "title": "DISCIPLINE: EVERY MORNING.", "sub": "WEEK 6", "tint": "discipline"},
+    {"t": 10.8, "cam": {"focus": ["discipline"], "zoom": 1.7, "dur": 0.9}},
+    {"t": 11.2, "who": "discipline", "set": 126},
+    {"t": 11.2, "who": "obsession", "set": 252},
+    {"t": 12.0, "who": "discipline", "tag": "NEVER SKIPS"},
+
+    {"t": 13.4, "title": "OBSESSION: TWICE A DAY.", "sub": "WEEK 9", "tint": "obsession"},
+    {"t": 13.4, "cam": {"focus": ["obsession"], "zoom": 1.7, "dur": 0.9}},
+    {"t": 13.6, "who": "obsession", "do": "punch", "speed": 1.6, "aura": 0.18, "say": "Again."},
+    {"t": 14.0, "who": "obsession", "set": 378},
+    {"t": 14.0, "who": "discipline", "set": 189},
+
+    {"t": 16.2, "title": "FIGHT NIGHT.", "sub": "WEEK 12", "sfx": "bell"},
+    {"t": 16.2, "cam": {"x": 0, "zoom": 1.0, "dur": 0.9}},
+    {"t": 16.4, "who": "talent", "do": "punch", "speed": 1.1, "dim": 0},
+    {"t": 16.5, "who": "ego", "do": "punch", "speed": 1.2, "dim": 0},
+    {"t": 16.4, "who": "discipline", "do": "punch", "speed": 1.15},
+    {"t": 16.6, "who": "obsession", "do": "punch", "speed": 1.45},
+    {"t": 16.8, "who": "discipline", "set": 252},
+    {"t": 16.8, "who": "obsession", "set": 504},
+
+    {"t": 18.8, "title": "ROUND 2. TALENT IS DONE.", "tint": "talent"},
+    {"t": 18.8, "cam": {"focus": ["talent"], "zoom": 1.6, "dur": 0.8}},
+    {"t": 19.0, "who": "talent", "do": "winded", "dim": 0.4, "say": "Can't... breathe...", "say_dur": 1.7},
+    {"t": 20.0, "who": "talent", "tag": "GASSED OUT"},
+
+    {"t": 21.2, "title": "EGO GETS KNOCKED OUT.", "tint": "ego"},
+    {"t": 21.2, "cam": {"focus": ["ego"], "zoom": 1.6, "dur": 0.7}},
+    {"t": 21.6, "who": "ego", "do": "sit", "sad": true, "dim": 0.5, "sfx": "thud"},
+    {"t": 21.6, "shake": 9},
+    {"t": 22.3, "who": "ego", "tag": "KO'D"},
+
+    {"t": 23.6, "title": "DISCIPLINE WINS ON POINTS.", "tint": "discipline"},
+    {"t": 23.6, "cam": {"focus": ["discipline"], "zoom": 1.6, "dur": 0.8}},
+    {"t": 23.9, "who": "discipline", "do": "celebrate", "aura": 0.18, "sfx": "bell"},
+    {"t": 24.4, "who": "discipline", "tag": "WON"},
+
+    {"t": 26.0, "title": "OBSESSION: KO IN ROUND 1.", "tint": "obsession"},
+    {"t": 26.0, "cam": {"focus": ["obsession"], "zoom": 1.6, "dur": 0.7}},
+    {"t": 26.2, "who": "obsession", "do": "power"},
+    {"t": 26.7, "flash": 0.15, "flash_color": "#FFD23F"},
+    {"t": 26.7, "shake": 12},
+    {"t": 27.6, "who": "obsession", "do": "celebrate", "aura": 0.32},
+    {"t": 27.9, "who": "obsession", "tag": "KO WIN"},
+
+    {"t": 28.4, "cam": {"x": 0, "zoom": 1.0, "dur": 1.0}},
+    {"t": 28.6, "end": "WHICH FIGHTER ARE YOU?", "tint": "#FFD23F"}
+  ]
+}
